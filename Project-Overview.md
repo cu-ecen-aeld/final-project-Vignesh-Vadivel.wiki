@@ -11,7 +11,7 @@ The project aims to simulate a lane-keeping assistance system for an ADAS Level 
 The motivation for this project is to explore the application of embedded Linux in autonomous vehicles and gain knowledge about the underlying communication protocols. We aim to address the real-world problem of detecting instances of driver negligence in an ADAS level 1 system, by leveraging the OpenCV library to analyze images.  
 
 # Block Diagram  
- [Block diagram](https://github.com/cu-ecen-aeld/final-project-Vignesh-Vadivel/blob/master/AESD_Final_Project.pdf)  
+ ![](https://github.com/cu-ecen-aeld/final-project-Vignesh-Vadivel/blob/master/Block_diagram/block_diagram.png)
 
 # Target Build System  
 We will be making use of Buildroot for our target system.  
@@ -23,9 +23,9 @@ The project requires the use of two Raspberry Pi boards. We have obtained a Rasp
 [OpenCV library](https://github.com/opencv/opencv.git)
 
 # Previously Discussed Content  
-Buildroot environment bringup(Lecture: week 3)  
-Embedded Socket Server (Lecture: week 4)  
-Driver Development (Lectures: weeks 5 and 6)  
+* Buildroot environment bringup(Lecture: week 3)  
+* Embedded Socket Server (Lecture: week 4)  
+* Driver Development (Lectures: weeks 5 and 6)  
 
 # New Content  
 * Building and Integrating the custom Linux image into Raspberry Pi  
@@ -55,7 +55,5 @@ This project is being done in a group of 2.
 # Schedule Page  
 [Project Schedule](https://github.com/users/Vignesh-Vadivel/projects/1/views/1)  
 
-
 # Reference  
 [Lane assistance](https://www.kbb.com/car-advice/lane-keeping-assist/)  
-[Synopsis](https://www.synopsys.com/automotive/autonomous-driving-levels.html)  
