@@ -1,1 +1,63 @@
-Hello
+# Overview:  
+The project aims to simulate a lane-keeping assistance system for an ADAS Level 1 autonomous vehicle. Forward-pointing cameras are the eyes of Lane Keeper Assistance. It monitors the lane markers (center and side stripes). The system is implemented to react when the vehicle drifts too close to lane markers. Based on the system, once your car deviates beyond a defined distance from one of the lane markers, LKA springs into action. That action may first inform the driver to act immediately in the form of dashboard data, and a buzzer would be triggered.  
+
+# Goals:  
+* To develop a loadable kernel module for the camera device and to deploy it in a custom Linux image using buildroot.  
+* To establish communication over a socket server for sending real-time frame data.  
+* To process incoming frames using OpenCV libraries and to detect unintended lane departures.  
+* To interface an OLED display and buzzer alarm for warning.  
+
+
+Motivation:
+The motivation for this project is to explore the application of embedded Linux in autonomous vehicles and gain knowledge about the underlying communication protocols. We aim to address the real-world problem of detecting instances of driver negligence in an ADAS level 1 system, by leveraging the OpenCV library to analyze images.
+
+
+
+Block Diagram
+
+
+Target Build System:
+We will be making use of Buildroot for our target system.
+
+Hardware Platform:
+The project requires the use of two Raspberry Pi boards. We have obtained a Raspberry Pi 3b+ from the ECEE department E-Store which will be used to host the custom linux kernel  and planning to use the second the Rapsbeery Pi 4b of our own for Image transformation which will be interfaced to an OLED display(SSD 1306) and Buzzer for warning purpose. Logtiech C270 camera will be used to read the lane data for autonomous system.  
+
+
+Open Source Projects Used:
+Opencv library : https://github.com/opencv/opencv
+
+
+Previously Discussed Content:
+Buildroot environment bringup(Lecture: week 3)
+Embedded Socket Server (Lecture: week 4)
+Driver Development (Lectures: weeks 5 and 6)
+
+
+New Content
+Done
+
+
+Shared Material
+Not Applicable
+
+
+Source Code Organization
+
+
+
+Group Overview
+This project is being done in a group of 2.
+
+
+
+Team project members:
+Done
+
+
+
+Schedule Page:
+Done
+
+
+reference: https://www.kbb.com/car-advice/lane-keeping-assist/
+https://www.synopsys.com/automotive/autonomous-driving-levels.html
