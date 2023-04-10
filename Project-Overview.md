@@ -11,7 +11,7 @@ The project aims to simulate a lane-keeping assistance system for an ADAS Level 
 The motivation for this project is to explore the application of embedded Linux in autonomous vehicles and gain knowledge about the underlying communication protocols. We aim to address the real-world problem of detecting instances of driver negligence in an ADAS level 1 system, by leveraging the OpenCV library to analyze images.  
 
 # Block Diagram  
- Dummy diag
+ [Block diagram](https://github.com/cu-ecen-aeld/final-project-Vignesh-Vadivel/blob/master/AESD_Final_Project.pdf)  
 
 # Target Build System  
 We will be making use of Buildroot for our target system.  
