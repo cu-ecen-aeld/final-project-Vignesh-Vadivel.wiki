@@ -23,29 +23,39 @@ The project requires the use of two Raspberry Pi boards. We have obtained a Rasp
 [OpenCV library](https://github.com/opencv/opencv.git)
 
 # Previously Discussed Content  
-Buildroot environment bringup(Lecture: week 3)
-Embedded Socket Server (Lecture: week 4)
-Driver Development (Lectures: weeks 5 and 6)
+Buildroot environment bringup(Lecture: week 3)  
+Embedded Socket Server (Lecture: week 4)  
+Driver Development (Lectures: weeks 5 and 6)  
 
 # New Content  
-Done  
+* Building and Integrating the custom Linux image into Raspberry Pi  
+* Development of kernel module for Logitech Camera C-270  
+* OpenCV library to process the incoming frames  
+* Integrating OLED Display and Buzzer alarm  
 
 # Shared Material  
 Not Applicable  
 
 # Source Code Organization  
-
+* Buildroot for camera driver can be found [here](https://github.com/cu-ecen-aeld/final-project-Nileshkartik95)  
+* Application code for Image processing, socket, OLED can be found [here](https://github.com/cu-ecen-aeld/final-project-Vignesh-Vadivel)  
 
 # Group Overview  
 This project is being done in a group of 2.  
 
-
 # Team project members  
-Done  
+* Nileshkartik Ashokkumar [nias5972@colorado.edu](nias5972@colorado.edu)  
+    * Driver development for Camera Module and loading into the custom linux kernel.  
+    * Integrating Buzzer alarm for warning.  
+
+* Vignesh Vadivel [viva9969@colorado.edu](viva9969@colorado.edu)  
+    * OpenCV algorithms to process the incoming frames.  
+    * Development and Integration of I2C driver for OLED display.  
 
 # Schedule Page  
-Done
+[Project Schedule](https://github.com/users/Vignesh-Vadivel/projects/1/views/1)  
 
 
-reference: [Lane assistance](https://www.kbb.com/car-advice/lane-keeping-assist/)
-[Synopsis](https://www.synopsys.com/automotive/autonomous-driving-levels.html)
+# Reference  
+[Lane assistance](https://www.kbb.com/car-advice/lane-keeping-assist/)  
+[Synopsis](https://www.synopsys.com/automotive/autonomous-driving-levels.html)  
