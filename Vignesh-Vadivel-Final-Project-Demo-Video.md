@@ -4,18 +4,18 @@ The project aims to simulate a lane-keeping assistance system for an ADAS Level 
 # Contribution  
 * Installed OpenCV libraries in the buildroot image on the server side.  
 * Installed OpenCV libraries in the Raspbian image on the client side to run the image processing algorithm.  
-* Developed an algorithm to segment lanes from the road and did further processing to ensure that the vehicle is in-lane or out of lane.  
-* Implemented multi-threading on the server side with necessary locks to capture the frames from the camera and send it over the socket to the client.  
+* Developed an algorithm to segment lanes from the road and did further processing to detect if the vehicle is in-lane or out of the lane.  
+* Implemented multi-threading on the server side with necessary locks to capture the frames from the camera and send them over the socket to the client.  
 
 # Video Outline  
-
+<To-do>  
 
 # Challenges  
 * Google::log library was not installed in the Raspbian image and stack overflow suggested to install this **libgoogle-glog-dev** library. Despite installing libgoogle-glog-dev library, OpenCV version couldn't recognize it. Hence we manually changed a few parameters in the CMAKE flags before generating Makefile to compile OpenCV libraries in the Raspbian image. This debugging took some time as there are only a few cores in the Raspberry PI  to compile entire OpenCV library.  
 * To segment the lanes in the image, initially we tried Hough lines detection and it took a lot of processing time. Hence we are forced to find other algorithms.  
-* Initially, We were unable to send images over the socket properly. We were not looking for acknowledgement after writing all bytes of data into the socket. Then we figured out the issue and resolved it.  
+* Initially, We were unable to send images over the socket properly. We were not looking for an acknowledgment after writing all bytes of data into the socket. Then we figured out the issue and resolved it.  
 
 # Lessons Learned  
-  * Better understanding of TCP/IP socket communication between server and client.  
-  * Learnt to use OpenCV image processing algorithms.  
-  * 
+* Better understanding of TCP/IP socket communication between server and client.  
+* Learnt to use OpenCV image processing algorithms.  
+* Understanding of threads and locks in realtime use cases.  
