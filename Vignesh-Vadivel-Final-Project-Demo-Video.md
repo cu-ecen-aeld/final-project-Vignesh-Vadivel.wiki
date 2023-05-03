@@ -16,6 +16,7 @@ To-do Insert link
 * Initially, We were unable to send images over the socket properly. We were not looking for an acknowledgment after writing all bytes of data into the socket. Then we figured out the issue and resolved it.  
 
 # Lessons Learned  
+The most important topics I learned from this project were:  
 * Better understanding of TCP/IP socket communication between server and client.  
 * Learnt to use OpenCV image processing algorithms.  
 * Understanding of threads and locks in realtime use cases.  
