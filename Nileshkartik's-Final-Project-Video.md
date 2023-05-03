@@ -1,7 +1,7 @@
 # Overview  
 This page provide's an overview of Nileshkartik Ashokkumar's contribution to the AESD Final Project
 
-# Contribution:  
+# Contribution  
 * Setup of the Buildroot image along with wifi configurations and SSH for rpi3b.  
   * set up the initial buildroot setup on the RPi3B and added the necessary packages.  
 Reference: [link](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds) 
@@ -19,7 +19,7 @@ Reference: [link](https://github.com/kjhughes097/pi-ssd1306-oled)
 * Interfacing Buzzer (GPIO) on the Client Side:  
   * Used GPIO to turn on the buzzer by simulating a PWM on the GPIO pin when a lane warning is detected.  
 
-# Video Outline:  
+# Video Outline  
 
 See <TODO: insert link to video>  
 
