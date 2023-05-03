@@ -13,8 +13,9 @@ The project aims to simulate a lane-keeping assistance system for an ADAS Level 
 # Challenges  
 * Google::log library was not installed in the Raspbian image and stack overflow suggested to install this **libgoogle-glog-dev** library. Despite installing libgoogle-glog-dev library, OpenCV version couldn't recognize it. Hence we manually changed a few parameters in the CMAKE flags before generating Makefile to compile OpenCV libraries in the Raspbian image. This debugging took some time as there are only a few cores in the Raspberry PI  to compile entire OpenCV library.  
 * To segment the lanes in the image, initially we tried Hough lines detection and it took a lot of processing time. Hence we are forced to find other algorithms.  
-* Initially, We were unable to send images over socket properly. We were not looking for acknowledgement after writing all bytes of data into the socket. Then we figured out the issue and resolved it.  
+* Initially, We were unable to send images over the socket properly. We were not looking for acknowledgement after writing all bytes of data into the socket. Then we figured out the issue and resolved it.  
 
 # Lessons Learned  
-* Better understanding of TCP/IP socket communication between server and client.  
-* 
+  * Better understanding of TCP/IP socket communication between server and client.  
+  * Learnt to use OpenCV image processing algorithms.  
+  * 
