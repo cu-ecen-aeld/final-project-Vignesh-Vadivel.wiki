@@ -11,15 +11,15 @@ The project aims to simulate a lane-keeping assistance system for an ADAS Level 
 To-do Insert link  
 
 # Challenges  
-* Google::log library was not installed in the Raspbian image and stack overflow suggested to install this **libgoogle-glog-dev** library. Despite installing libgoogle-glog-dev library, OpenCV version couldn't recognize it. Hence we manually changed a few parameters in the CMAKE flags before generating Makefile to compile OpenCV libraries in the Raspbian image. This debugging took some time as there are only a few cores in the Raspberry PI  to compile entire OpenCV library.  
+* Google::log library was not installed in the Raspbian image and stack overflow suggested to install this **libgoogle-glog-dev** library. Despite installing libgoogle-glog-dev library, the OpenCV version couldn't recognize it. Hence we manually changed a few parameters in the CMAKE flags before generating Makefile to compile OpenCV libraries in the Raspbian image. This debugging took some time as there are only a few cores in the Raspberry PI  to compile the entire OpenCV library.  
 * To segment the lanes in the image, initially we tried Hough lines detection and it took a lot of processing time. Hence we are forced to find other algorithms.  
-* Initially, We were unable to send images over the socket properly. We were not looking for an acknowledgment after writing all bytes of data into the socket. Then we figured out the issue and resolved it.  
+* Initially, We were unable to send continuous frames over the socket properly. It is mainly because the server was not looking for an acknowledgment after writing all bytes of data into the socket. The server has to wait till all chunks of data have been received by the client before sending the next frame. Then we figured out the issue and resolved it.  
 
 # Lessons Learned  
 The most important topics I learned from this project were:  
 * Better understanding of TCP/IP socket communication between server and client.  
 * Learnt to use OpenCV image processing algorithms.  
-* Understanding of threads and locks in realtime use cases.  
+* Understanding of threads and locks in real-time use cases when sending continuous data.  
 
 # References  
 * OpenCV installation on Raspberry PI [link](https://qengineering.eu/install-opencv-4.5-on-raspberry-pi-4.html)  
