@@ -9,7 +9,10 @@ The project aims to simulate a lane-keeping assistance system for an ADAS Level 
 * Implemented multi-threading on the server side with necessary locks to capture the frames from the camera and send them over the socket to the client.  
 
 # Video Outline  
-To-do Insert link  
+The demo video could be found in this [link.](https://drive.google.com/file/d/1Bzq2YDlp4wvBLrYoxQmB7VGmd1acYwA3/view?usp=share_link)  
+* The demo video demonstrates OpenCV on the buildroot image.  
+* OpenCV algorithm on the client side.  
+* Socket Server communication.  
 
 # Challenges  
 * Google::log library was not installed in the Raspbian image and stack overflow suggested to install this **libgoogle-glog-dev** library. Despite installing libgoogle-glog-dev library, the OpenCV version couldn't recognize it. Hence we manually changed a few parameters in the CMAKE flags before generating Makefile to compile OpenCV libraries in the Raspbian image. This debugging took some time as there are only a few cores in the Raspberry PI  to compile the entire OpenCV library.  
