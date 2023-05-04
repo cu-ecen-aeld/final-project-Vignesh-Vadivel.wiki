@@ -21,7 +21,7 @@ Reference: [link](https://github.com/kjhughes097/pi-ssd1306-oled)
 
 # Video Outline  
 
-See <TODO: insert link to video>  
+[link to video](https://drive.google.com/file/d/1ilNFdjDBoOMUdSbSExRlVjgDdlh4yhdK/view?usp=share_link)  
 
 The video demonstrates:  
 
