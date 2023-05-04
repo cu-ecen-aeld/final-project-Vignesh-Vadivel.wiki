@@ -5,6 +5,7 @@ The project aims to simulate a lane-keeping assistance system for an ADAS Level 
 * Installed OpenCV libraries in the buildroot image on the server side.  
 * Installed OpenCV libraries in the Raspbian image on the client side to run the image processing algorithm.  
 * Developed an algorithm to segment lanes from the road and did further processing to detect if the vehicle is in-lane or out of the lane.  
+* Implemented socket server communication to send frames of image data over the socket to the client. Did basic experiments to understand the communication by sending chunks of data and made sure there is no data loss in it.  
 * Implemented multi-threading on the server side with necessary locks to capture the frames from the camera and send them over the socket to the client.  
 
 # Video Outline  
